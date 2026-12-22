@@ -4,10 +4,10 @@ metadata:
   name: mlops-api-service
 spec:
   selector:
-    app: 
+    app: iris-api
   ports:
-    - name: 
+    - name: http
       protocol: TCP
-      port: 
-      targetPort: 
-  type: 
+      port: 5500
+      targetPort: 5500
+  type: ClusterIP

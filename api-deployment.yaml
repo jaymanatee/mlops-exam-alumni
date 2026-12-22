@@ -3,21 +3,21 @@ kind: Deployment
 metadata:
   name: mlops-exam-api-deployment
   labels:
-    app: 
+    app: iris-api
 spec:
   replicas: 1
   selector:
     matchLabels:
-      app: 
+      app: iris-api
   template:
     metadata:
       labels:
-        app: 
+        app: iris-api
     spec:
       containers:
-      - name: 
-        image: gcr.io/icai2025/mlops-exam-api:latest
+      - name: mlops-api
+        image: gcr.io/practica-gke/mlops-exam-api:latest
         ports:
         - name: 
-          containerPort: 
+          containerPort: 5500
 

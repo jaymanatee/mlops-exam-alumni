@@ -13,7 +13,7 @@ COPY app.py .
 COPY model.pkl .
 
 # Exponer el puerto en el que se ejecutará la aplicación
-EXPOSE 
+EXPOSE 5500
 
 # Comando para ejecutar la aplicación cuando se inicie el contenedor
-CMD ["python", "apps.py"]
+CMD ["python", "app.py"]
