@@ -3,22 +3,22 @@ kind: Deployment
 metadata:
   name: mlops-exam-web-deployment
   labels:
-    app: 
+    app: iris-web
 spec:
   replicas: 1
   selector:
     matchLabels:
-      app: 
+      app: iris-web
   template:
     metadata:
       labels:
-        app: 
+        app: iris-web
     spec:
       containers:
-      - name: 
+      - name: mlops-web
         image: gcr.io/icai2025/mlops-exam-web:latest
         ports:
-        - containerPort:
+        - containerPort: 8501
         env:
         - name: API_URL
-          value: http://:5500/predict 
+          value: http://mlops-api-service:5500/predict 

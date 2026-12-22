@@ -4,9 +4,9 @@ metadata:
   name: mlops-web-service
 spec:
   selector:
-    app: 
+    app: iris-web
   ports:
     - protocol: TCP
-      port: 
-      targetPort: 
+      port: 80
+      targetPort: 8501
   type:
